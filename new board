@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Sign Board Light | Custom Neon Lights</title>
+  <meta name="description" content="Custom Neon Sign Board Light – Birthday, Wedding, Shop, Home & Business Neon Lights. Order on WhatsApp." />
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#fff}
+    header{background:#111;padding:20px;text-align:center}
+    header h1{color:#00ffd5;margin:0}
+    header p{color:#ccc}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold}
+    section{padding:40px 20px;max-width:1100px;margin:auto}
+    .btn{display:inline-block;padding:12px 20px;background:#00ffd5;color:#000;text-decoration:none;border-radius:30px;font-weight:bold}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+    .card{background:#111;padding:15px;border-radius:12px;text-align:center}
+    footer{background:#111;text-align:center;padding:20px;color:#aaa}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Neon Sign Board Light</h1>
+  <p>Custom Neon Lights | कस्टम नियोन साइन बोर्ड</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#order">Custom Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Welcome | स्वागत है</h2>
+  <p>
+    We make <b>Custom Neon Sign Board Lights</b> for Shops, Home, Birthday, Wedding, Cafe & Business.  
+    हम आपके लिए आपकी पसंद के अनुसार कस्टम Neon Light बनाते हैं।
+  </p>
+  <a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">Order on WhatsApp</a>
+</section>
+
+<section id="gallery">
+  <h2>Our Neon Designs | हमारे डिज़ाइन</h2>
+  <div class="gallery">
+    <div class="card">Shop Name Neon</div>
+    <div class="card">Birthday Neon Light</div>
+    <div class="card">Wedding & Event Neon</div>
+    <div class="card">Home Decor Neon</div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Custom Order | कस्टम ऑर्डर</h2>
+  <p>
+    Apna text, color aur size WhatsApp par bheje.  
+    हम आपको price aur delivery details बता देंगे।
+  </p>
+  <a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">Custom Order on WhatsApp</a>
+</section>
+
+<section id="contact">
+  <h2>Contact Us | संपर्क करें</h2>
+  <p>📞 Call / WhatsApp: <b>+91 XXXXXXXXXX</b></p>
+  <p>📍 Location: India</p>
+</section>
+
+<footer>
+  <p>© 2025 Neon Sign Board Light | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
